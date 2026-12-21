@@ -1,3 +1,6 @@
+> **This repo has moved** to [fde-agent-portfolio](https://github.com/kolajoseph87/fde-agent-portfolio/tree/main/projects/agent-guardrails), with its full history.
+> Lesson tags there start with the project name, for example `agent-guardrails/lesson-01`. This copy is archived (read-only).
+
 # agent-guardrails
 
 **A hands-on course and a Python package: build the safety controls every AI agent needs, step by step.**
